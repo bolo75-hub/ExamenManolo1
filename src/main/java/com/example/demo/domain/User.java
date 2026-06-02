@@ -29,6 +29,10 @@ public class User {
 		// TODO Auto-generated constructor stub
 	}
 
+	public User() {
+		// TODO Auto-generated constructor stub
+	}
+
 	//fields
 	@Id// the framework is going to use the annotation to create the table in the database
 	@GeneratedValue(strategy = GenerationType.IDENTITY)//Is to specific a increment value of ID( this annotation is optional)

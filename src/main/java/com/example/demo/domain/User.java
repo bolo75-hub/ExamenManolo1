@@ -1,8 +1,4 @@
 package com.example.demo.domain;
-
-import java.time.LocalDate;
-
-import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -11,7 +7,6 @@ import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 /**
-
 @author diego
 may 29, 2026
 
@@ -32,7 +27,6 @@ public class User {
 	public User() {
 		// TODO Auto-generated constructor stub
 	}
-
 	//fields
 	@Id// the framework is going to use the annotation to create the table in the database
 	@GeneratedValue(strategy = GenerationType.IDENTITY)//Is to specific a increment value of ID( this annotation is optional)

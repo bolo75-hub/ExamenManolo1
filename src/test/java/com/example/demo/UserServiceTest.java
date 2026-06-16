@@ -68,7 +68,6 @@ public class UserServiceTest {
         // Assert
         assertThat(foundUser.getName()).isEqualTo("René López-Ñuñez");
     }
-
     @Test
     void testUserService_GetUser_ShouldThrowException_WhenIdIsNegative() {
         // Arrange
@@ -78,7 +77,6 @@ public class UserServiceTest {
         assertThatThrownBy(() -> userService.getUser(negativeId))
             .isInstanceOf(NoSuchElementException.class);
     }
-
     @Test
     void testUserService_GetUser_ShouldReturnUpdatedData_AfterDatabaseChange() {
         // Arrange
